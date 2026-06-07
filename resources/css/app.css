@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    background: #f1f5f9;
+}
+
+body {
+    font-family: Vazirmatn, ui-sans-serif, system-ui, sans-serif;
+}
+
+.erp-shell h1,
+.erp-shell h2,
+.erp-shell h3 {
+    color: #0f172a;
+    letter-spacing: 0;
+}
+
+.erp-shell header h2,
+.erp-shell main h2 {
+    font-size: 1rem !important;
+    line-height: 1.5rem !important;
+}
+
+.erp-shell .py-12 {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+}
+
+.erp-shell .bg-white.rounded-lg,
+.erp-shell .bg-white.overflow-hidden,
+.erp-shell form.bg-white,
+.erp-shell .shadow-md,
+.erp-shell .shadow-sm {
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 0.5rem !important;
+    box-shadow: 0 1px 2px rgb(15 23 42 / 0.04) !important;
+}
+
+.erp-shell .p-6 {
+    padding: 1rem !important;
+}
+
+.erp-shell .mb-6 {
+    margin-bottom: 1rem !important;
+}
+
+.erp-shell table {
+    width: 100%;
+    border-collapse: separate !important;
+    border-spacing: 0;
+    overflow: hidden;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 0.5rem;
+    background: #fff;
+    font-size: 0.8125rem;
+}
+
+.erp-shell thead,
+.erp-shell .bg-gray-200 {
+    background: #f8fafc !important;
+}
+
+.erp-shell th {
+    border-color: #e2e8f0 !important;
+    padding: 0.625rem 0.75rem !important;
+    color: #475569;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-align: right;
+}
+
+.erp-shell td {
+    border-color: #e2e8f0 !important;
+    padding: 0.625rem 0.75rem !important;
+    color: #334155;
+    vertical-align: top;
+}
+
+.erp-shell tbody tr:hover {
+    background: #f8fafc !important;
+}
+
+.erp-shell input,
+.erp-shell select,
+.erp-shell textarea {
+    border-color: #cbd5e1 !important;
+    border-radius: 0.5rem !important;
+    font-size: 0.875rem !important;
+}
+
+.erp-shell input:focus,
+.erp-shell select:focus,
+.erp-shell textarea:focus {
+    border-color: #0d9488 !important;
+    box-shadow: 0 0 0 1px #0d9488 !important;
+}
+
+.erp-shell a[class*="bg-blue"],
+.erp-shell button[class*="bg-blue"],
+.erp-shell .bg-blue-500,
+.erp-shell .bg-blue-600 {
+    background-color: #0d9488 !important;
+}
+
+.erp-shell a[class*="bg-blue"]:hover,
+.erp-shell button[class*="bg-blue"]:hover {
+    background-color: #0f766e !important;
+}
+
+.erp-shell a[class*="bg-yellow"],
+.erp-shell button[class*="bg-yellow"] {
+    background-color: #64748b !important;
+}
+
+.erp-shell a[class*="bg-purple"],
+.erp-shell button[class*="bg-purple"] {
+    background-color: #2563eb !important;
+}
+
+.erp-shell a[class*="bg-red"],
+.erp-shell button[class*="bg-red"] {
+    background-color: #dc2626 !important;
+}
+
+.erp-shell a[class*="bg-"],
+.erp-shell button[class*="bg-"] {
+    border-radius: 0.375rem !important;
+    padding: 0.375rem 0.75rem !important;
+    font-size: 0.75rem !important;
+    font-weight: 700;
+}
+
+.erp-shell .text-2xl {
+    font-size: 1.125rem !important;
+    line-height: 1.75rem !important;
+}
+
+.erp-shell .text-lg {
+    font-size: 0.95rem !important;
+}
+
+.erp-shell .gap-4 {
+    gap: 0.75rem !important;
+}
